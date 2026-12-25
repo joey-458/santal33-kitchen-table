@@ -16,6 +16,6 @@ Safety: spray once on your inner forearm and wait 24 hours before wearing
 it properly. If it itches or reddens, wash off and do not use. Keep away
 from eyes, flames and children. Inspired by Santal 33's notes, not the
 original."""
-assert len(entry) <= 1000, len(entry)
+assert len(entry) <= 1000 and "100 g" in entry, len(entry)
 with open("/output/entry.txt", "w") as f:
     f.write(entry)
